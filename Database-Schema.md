@@ -1,3 +1,5 @@
+https://tombetthauser.github.io/likebook/thumb1.png
+
 # Welcome to the Likebook Wiki!
 
 Below are some ideas for the possible design, schema and build plan for Likebook.
